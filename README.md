@@ -26,7 +26,7 @@ I'm driven by curiosity: I learn by building, keep exploring new ideas and alway
 
 ## ~/ now
 
-- 🔧 Getting my MSc dissertation repo ready to go public
+- 🚗 My MSc dissertation repo is now public: [driver-fatigue-detection](https://github.com/emimendoza1502/driver-fatigue-detection)
 - 🧠 Building a neural network from scratch in NumPy, no frameworks
 - 💼 Looking for Data Scientist, Machine Learning Engineer and Computer Vision Engineer roles
 
@@ -46,7 +46,7 @@ I'm driven by curiosity: I learn by building, keep exploring new ideas and alway
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Driver Fatigue Detection**<br>MSc dissertation · 2026 | Real-time fatigue alert from two MobileNetV2 classifiers (eye state and yawning), designed for edge hardware in vehicles. 99% eye-state accuracy on unseen images; a stricter split showed yawning accuracy falling from 100% to 93.8%, documented as a lesson in honest evaluation. Repo going public in January 2027 | Python, MobileNetV2, pytest, CRISP-DM |
+| **[Driver Fatigue Detection](https://github.com/emimendoza1502/driver-fatigue-detection)**<br>MSc dissertation · 2026 | Drowsiness alert from video: two MobileNetV2 classifiers (eye state and yawning) on MediaPipe face crops, plus a PERCLOS/yawn temporal monitor. 99% eye-state accuracy on unseen images; a stricter split showed yawning accuracy falling from 100% to 93.8%, documented as a lesson in honest evaluation. Tests run in CI on every push. | Python, TensorFlow, MediaPipe, pytest, GitHub Actions, CRISP-DM |
 | **Facial Expression Recognition**<br>MSc Deep Learning · 2025–26 | CNN image classifier for facial expressions built on EfficientNet | Python, EfficientNet |
 | **Used Car Price Prediction**<br>MSc Advanced ML · 2025–26 | Random Forest vs Gradient Boosted Trees, with PCA and Isomap, on AutoTrader data. The tuned GBT reached a validation RMSE of about £4,469, explained with SHAP | scikit-learn, SHAP |
 | **Parallel and Distributed Data Processing**<br>MSc HPC and Big Data · 2025–26 | Parallel and distributed data pipelines | OpenMP, MPI, Hadoop, Spark, Kafka |
