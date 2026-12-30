@@ -1,16 +1,14 @@
-## Hi there 👋
+## ~/ whoami
+(tus 2-3 líneas)
 
-<!--
-**emimendoza1502/emimendoza1502** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Tu cita"
+> — Autor
 
-Here are some ideas to get you started:
+## ~/ now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ~/ toolbox
+<img src="https://skillicons.dev/icons?i=py,pytorch" />
+
+## ~/ projects
+
+## ~/ contact
