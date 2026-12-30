@@ -8,9 +8,7 @@
 
 ## ~/ whoami
 
-```console
-$ cat about.txt
-```
+`$ cat about.txt`
 
 Hi, I'm **Emiliano**, a data scientist who builds machine learning and computer vision systems end to end, from data pipelines to models running on edge hardware.
 
@@ -23,6 +21,7 @@ I'm driven by curiosity: I learn by building, keep exploring new ideas and alway
 - 📍 Manchester, UK · open to roles across the UK and Europe
 
 > *"We can only see a short distance ahead, but we can see plenty there that needs to be done."*
+>
 > — Alan Turing, 1950
 
 ## ~/ now
@@ -62,7 +61,7 @@ I'm driven by curiosity: I learn by building, keep exploring new ideas and alway
 | Project | What it does | Stack |
 |---|---|---|
 | **Urban Noise Discrimination · Visteon** | Embedded sensor network that discriminates urban noise sources with signal processing | Raspberry Pi, ESP32, DSP |
-| **Automatic Control of a Dynamic Process · CAETEC** | Closed-loop automatic control system, presented at Expo-Ingenierías | PID control |
+| **PID Temperature Control for a Tilapia Farm · CAETEC** | Closed-loop PID system that controls the temperature of a tilapia farm. Best Campus Project at Expo-Ingenierías 2022 | PID control |
 | **ALU Design · Intel** | Arithmetic logic unit programmed in VHDL on a DE10-LITE FPGA | VHDL, FPGA |
 
 </details>
